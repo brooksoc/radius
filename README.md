@@ -1,7 +1,7 @@
-### From Python to Numpy
+# tray
 Copyright (c) 2017 Nicolas P. Rougier  
 **License**: [Creative Commons Attribution 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).  
-**Website**: http://www.labri.fr/perso/nrougier/from-python-to-numpy
+**Website**: http://www.labri.fr/perso/nrougier/tray
 
 There are already a fair number of books about NumPy
 (see [bibliography](10-bibliography.rst)) and a legitimate question is to
