@@ -6,7 +6,7 @@
 import numpy as np
 
 
-def poisson_disk_sample(width=1.0, height=1.0, radius=0.025, k=30):
+def Bridson_sampling(width=1.0, height=1.0, radius=0.025, k=30):
     # References: Fast Poisson Disk Sampling in Arbitrary Dimensions
     #             Robert Bridson, SIGGRAPH, 2007
     def squared_distance(p0, p1):
@@ -125,13 +125,13 @@ if __name__ == '__main__':
     draw_voronoi(ax, X.ravel(), Y.ravel())
 
     ax = plt.subplot(1, 3, 3, aspect=1)
-    P = poisson_disk_sample(width=1.0, height=1.0, radius=0.025, k=30)
+    P = Bridson_sampling(width=1.0, height=1.0, radius=0.025, k=30)
     plt.scatter(P[:, 0], P[:, 1], s=10, facecolor='w', edgecolor='0.5')
     ax.set_xlim(0, 1), ax.set_ylim(0, 1)
     ax.set_xticks([]), ax.set_yticks([])
-    ax.set_title("Poisson-disk sampling", fontsize=18)
+    ax.set_title("Bridson sampling", fontsize=18)
     draw_voronoi(ax, P[:, 0], P[:, 1])
 
     plt.tight_layout(pad=2.5)
-    # plt.savefig("../pics/sampling.png")
+    plt.savefig("../data/sampling.png")
     plt.show()
